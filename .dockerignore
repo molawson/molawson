@@ -1,0 +1,10 @@
+*
+!Gemfile
+!Gemfile.lock
+!application.rb
+!config.ru
+!config/
+!lib/
+!public/
+!views/
+**/.DS_Store
