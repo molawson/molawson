@@ -2,23 +2,15 @@ GEM
   remote: https://rubygems.org/
   specs:
     base64 (0.3.0)
-    connection_pool (3.0.2)
-    faraday (2.15.1)
-      faraday-net_http (>= 2.0, < 3.6)
-      json
-      logger
-    faraday-net_http (3.5.0)
-      net-http (~> 0.5)
-    json (3.1.0)
+    drb (2.2.3)
     logger (1.7.0)
+    minitest (6.0.6)
+      drb (~> 2.0)
+      prism (~> 1.5)
     multi_json (1.21.2)
     mustermann (3.1.1)
-    net-http (0.10.0)
-      net-protocol (>= 0.3.0)
-      uri (>= 0.11.1)
-    net-protocol (0.4.0)
-      timeout
     nio4r (2.7.5)
+    prism (1.9.0)
     puma (8.0.2)
       nio4r (~> 2.0)
     rack (3.2.8)
@@ -29,11 +21,12 @@ GEM
     rack-session (2.1.2)
       base64 (>= 0.1.0)
       rack (>= 3.0.0)
+    rack-test (2.3.0)
+      rack (>= 1.3)
     rake (13.4.2)
-    redis (6.0.0)
-      redis-client (= 0.30.1)
-    redis-client (0.30.1)
-      connection_pool
+    rexml (3.4.4)
+    rss (0.3.3)
+      rexml
     sinatra (4.2.1)
       logger (>= 1.6.0)
       mustermann (~> 3.0)
@@ -48,8 +41,6 @@ GEM
       sinatra (= 4.2.1)
       tilt (~> 2.0)
     tilt (2.9.0)
-    timeout (0.6.1)
-    uri (1.1.2)
 
 PLATFORMS
   aarch64-linux
@@ -58,10 +49,11 @@ PLATFORMS
   x86_64-linux
 
 DEPENDENCIES
-  faraday
+  minitest
   puma
+  rack-test
   rake
-  redis
+  rss
   sinatra
   sinatra-contrib
 

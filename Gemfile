@@ -3,9 +3,12 @@ source 'https://rubygems.org'
 gem 'sinatra'
 gem 'sinatra-contrib'
 
-gem 'redis'
 gem 'puma'
-
-gem 'faraday'
+gem 'rss'
 
 gem 'rake'
+
+group :test do
+  gem 'minitest'
+  gem 'rack-test'
+end

@@ -1,11 +1,5 @@
-require './application'
+require 'minitest/test_task'
 
-desc 'import posts from Roon'
-task :update_posts do
-  require 'post_fetcher'
+Minitest::TestTask.create
 
-  puts 'Fetching posts'
-  PostFetcher.fetch
-
-  puts 'Done'
-end
+task default: :test
